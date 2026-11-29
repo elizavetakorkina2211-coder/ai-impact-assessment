@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# --- данные ---
+# Anthropic Economic Index (~650 МБ) не храним, скачивается scripts/download_aei.py
+data/raw/aei/
+*.zip
+# macOS
+.DS_Store
